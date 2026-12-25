@@ -1,4 +1,5 @@
- <h1 align="center">Hi 👋, I'm Parth</h1>
+
+<h1 align="center">Hi 👋, I'm Parth</h1>
 <h3 align="center">AI & Machine Learning Student | Developer | Tech Enthusiast</h3>
 
 <p align="center">
@@ -32,12 +33,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Parth32007&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parth32007&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Parth32007&theme=tokyonight&hide_border=true" />
 </p>
 
 ### 🌐 Connect With Me
