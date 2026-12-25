@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Parth</h1>
+<h3 align="center">BTech AIML Student | Aspiring Developer</h3>
 
-<!--
-**Parth32007/Parth32007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 Currently working on AI/ML Projects
+- 🌱 Learning Data Structures & Algorithms
+- 💻 Interested in AI, ML and Web Development
+- 🚀 Building projects and improving my skills
 
-Here are some ideas to get you started:
+### 🛠️ Languages and Tools
+Python | C++ | HTML | CSS | JavaScript | SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Parth32007&show_icons=true)
+
+### 🔥 Contribution Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=Parth32007)
